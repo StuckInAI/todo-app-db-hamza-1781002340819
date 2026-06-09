@@ -1,0 +1,25 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.empty {
+  padding: 48px 20px;
+  text-align: center;
+  color: var(--color-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.empty p {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.empty span {
+  font-size: 0.875rem;
+}
